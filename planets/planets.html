@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/planets/planets.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="menu-top">
+            <ul>
+                <li>
+                    <img src="/img/logotype(1).png" alt="logo">
+                </li>
+                <li>ACCUEIL</li>
+                <li>PROCHAINE MISSION</li>
+            </ul>
+        </nav>
+    </header>
+
+        <div class="all-else">
+        <div class="part-one">
+            <nav class="menu-left">
+                <ul>
+                    <li>
+                       <span class="icon"><i class="fa-solid fa-earth-africa"></i></span>
+                        <span>PLANÈTES</span>
+                    </li>
+                    <li>
+                        <span class="icon"><i class="fa-solid fa-car"></i></span>
+                        <span>PLANÈTES</span>
+                    </li>
+                    <li>
+                        <span class="icon"><i class="fa-brands fa-reddit-alien"></i></span>
+                        <span>PERSONNES</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="part-two">
+
+            <main>
+                <h1>PLANÈTES</h1>
+                
+                <select class="populationSelect" name="" id="">
+                    <option class="populationOption" selected="selected">Par population</option>
+                    <option class="populationOption" value="100000">0 à 100 000</option>
+                    <option class="populationOption" value="100000000">100 000 à 100 000 000</option>
+                    <option class="populationOption" value="100000000">+100 000 000</option>
+                </select>
+
+                <input type="text" placeholder="Faites votre recherche">
+
+           
+                <div class="allPlanets">
+                    <div class="planet-attributes">
+                        <p>Nom</p>
+                        <p>Terrain</p>
+                    </div>
+                </div>
+
+
+            <p><span class="result-nb"></span> résultat(s)</p>
+            </main>
+
+            <section class="planetDetails">
+                <p>Sélectionner le contenue à afficher !</p>
+            </section>
+        </div>
+    </div>
+
+
+    <script src="https://kit.fontawesome.com/dc215cca8a.js" crossorigin="anonymous"></script>
+    <script src="/planets/planets.js"></script>
+</body>
+</html>

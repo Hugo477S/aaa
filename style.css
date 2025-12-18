@@ -1,0 +1,146 @@
+body {
+    margin: 0;
+    background-color: black;
+    color: white;
+}
+
+h2, h1, h3 {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-size: 10px;
+}
+
+button {
+    padding: 7px 12px;
+    border: 1px solid white;
+    border-radius: 0;
+    background-color: black;
+    color: white; 
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.menu-top ul {
+    display: flex;
+    align-items: center;
+    border: 1px solid white; 
+}
+
+.menu-top ul li {
+    margin-left: 30px;
+
+}
+
+.menu-top img {
+    width: 200px;
+}
+
+.all-else {
+    display: flex;
+}
+
+.part-one {
+    width: 7%;
+}
+
+.menu-left {
+    height: 100%;
+    padding-top: 24px;
+    border: 1px solid white;
+}
+
+.menu-left li {
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.icon {
+    font-size: 30px;
+    margin-bottom: 3px;
+}
+
+.part-two {
+    width: 93%;
+    padding-top: 30px;
+    
+}
+
+aside {
+    margin-left: auto;
+    margin-right: auto;
+    width: 94%;
+    border: 1px solid white;
+    padding: 20px 0 20px 20px;
+    margin-bottom: 7%;
+}
+
+h2 {
+    font-size: 15px;
+    color: aquamarine;
+    border-bottom: 10px;
+}
+
+aside p {
+    margin-bottom: 22px;
+}
+
+aside span {
+    color: aquamarine;
+}
+
+main {
+    margin-left: auto;
+    margin-right: auto;
+    width: 94%;
+    padding: 20px 0 20px 14px;
+    border: white 1px solid;
+}
+
+h1 {
+    font-size: 16px;
+    color: aquamarine;
+}
+
+.nb-container {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    display: flex;
+    margin-bottom: 40px;
+}
+
+.nb {
+    width: 20%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    height: 38px;
+}
+
+h3 {
+    font-size: 12px;
+}
+
+.nb p {
+    margin: 0;
+    padding: 0;
+}
+
+.icon-nb {
+    height: 100%;
+    font-size: 36px;
+    color: aquamarine;
+}
